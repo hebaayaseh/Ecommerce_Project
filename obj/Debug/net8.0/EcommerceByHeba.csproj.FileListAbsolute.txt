@@ -1,0 +1,14 @@
+C:\Users\hebah\source\repos\EcommerceByHeba\EcommerceByHeba\bin\Debug\net8.0\EcommerceByHeba.exe
+C:\Users\hebah\source\repos\EcommerceByHeba\EcommerceByHeba\bin\Debug\net8.0\EcommerceByHeba.deps.json
+C:\Users\hebah\source\repos\EcommerceByHeba\EcommerceByHeba\bin\Debug\net8.0\EcommerceByHeba.runtimeconfig.json
+C:\Users\hebah\source\repos\EcommerceByHeba\EcommerceByHeba\bin\Debug\net8.0\EcommerceByHeba.dll
+C:\Users\hebah\source\repos\EcommerceByHeba\EcommerceByHeba\bin\Debug\net8.0\EcommerceByHeba.pdb
+C:\Users\hebah\source\repos\EcommerceByHeba\EcommerceByHeba\obj\Debug\net8.0\EcommerceByHeba.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hebah\source\repos\EcommerceByHeba\EcommerceByHeba\obj\Debug\net8.0\EcommerceByHeba.AssemblyInfoInputs.cache
+C:\Users\hebah\source\repos\EcommerceByHeba\EcommerceByHeba\obj\Debug\net8.0\EcommerceByHeba.AssemblyInfo.cs
+C:\Users\hebah\source\repos\EcommerceByHeba\EcommerceByHeba\obj\Debug\net8.0\EcommerceByHeba.csproj.CoreCompileInputs.cache
+C:\Users\hebah\source\repos\EcommerceByHeba\EcommerceByHeba\obj\Debug\net8.0\EcommerceByHeba.dll
+C:\Users\hebah\source\repos\EcommerceByHeba\EcommerceByHeba\obj\Debug\net8.0\refint\EcommerceByHeba.dll
+C:\Users\hebah\source\repos\EcommerceByHeba\EcommerceByHeba\obj\Debug\net8.0\EcommerceByHeba.pdb
+C:\Users\hebah\source\repos\EcommerceByHeba\EcommerceByHeba\obj\Debug\net8.0\EcommerceByHeba.genruntimeconfig.cache
+C:\Users\hebah\source\repos\EcommerceByHeba\EcommerceByHeba\obj\Debug\net8.0\ref\EcommerceByHeba.dll
